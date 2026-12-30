@@ -1,0 +1,17 @@
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" xmlns="http://www.w3.org/2000/svg" width="960" height="440" viewBox="0 0 960 440">
+<title>GM 93425101 • Stereo AUX • TDA7313D</title>
+<rect width="960" height="440" fill="#fcfaf4"/>
+<g font-family="DejaVu Sans,sans-serif" fill="#232936" font-size="21">
+<text x="34" y="46" font-weight="bold">3.5 mm TRS</text><text x="922" y="46" text-anchor="end" font-weight="bold">TDA7313D</text>
+<defs><g id="channel">
+<path d="M170 0H232m100 0H570m16 0H740M425 0V35m0 54V115H133M425 115H658" fill="none" stroke="currentColor" stroke-width="4"/>
+<path d="M232 -11H332V11H232ZM414 35H436V89H414ZM570 -26V26M586 -26V26" fill="none" stroke="#232936" stroke-width="4"/>
+<circle cx="425" cy="0" r="6" fill="currentColor"/>
+<text x="243" y="-25">47 kΩ</text><text x="451" y="70">10 kΩ</text><text x="514" y="-41">10 µF / 50 V</text><text x="596" y="-10" font-size="28">+</text>
+<text x="34" y="122">Sleeve</text><text x="670" y="122" font-size="18">Signal GND</text>
+<circle cx="425" cy="115" r="5" fill="#232936"/>
+</g></defs>
+<use xlink:href="#channel" y="116" color="#166683"/><use xlink:href="#channel" y="288" color="#a33230"/>
+<text x="34" y="123">Tip · L</text><text x="34" y="295">Ring · R</text>
+<text x="758" y="123">13 · L3</text><text x="758" y="295">9 · R3</text>
+</g></svg>
