@@ -16,6 +16,10 @@ Moje rádio je z mexické verze Suburbanu a má označení **GM/ELECLA 93425101*
 
 U mě vede zvuk kazety na **pin 13 (L3, levý)** a **pin 9 (R3, pravý)**. [Rozložení vývodů TDA7313 najdete na první straně, pohled shora](https://www.ame.cz/TDA7313-a261375.pdf#page=1). Než něco odpojíte, najděte značku pinu 1 a projděte si cesty na své desce. Čip má tři páry vstupů a u jiného rádia může být kazeta na jiném páru.
 
+Tady jsou přímo plošky na mé desce, označené **13 = levý (L)** a **9 = pravý (R)** kanál. Vedou ke vstupům čipu, takže není potřeba pájet přímo na jeho drobné nožičky.
+
+<img src="photos/tda7313d-pins.jpg" alt="Plošky vstupů TDA7313D označené 13 (levý) a 9 (pravý)" width="500">
+
 ## Co stačilo koupit
 
 - 2× odpor 47 kΩ a 2× odpor 10 kΩ
@@ -27,12 +31,16 @@ U mě vede zvuk kazety na **pin 13 (L3, levý)** a **pin 9 (R3, pravý)**. [Rozl
 
 ## Jak jsem to zapojil
 
-1. Rádio před rozebráním a pájením odpojte od napájení. Najděte obě cesty od kazetového předzesilovače ke vstupům čipu. Původní zvuk z mechaniky jsem v obou kanálech odpojil a AUX přivedl na stranu vedoucí k čipu. Nenechávejte oba zdroje spojené a nepřipojujte jack k magnetické hlavě.
+1. Rádio před rozebráním a pájením odpojte od napájení. Najděte obě cesty od kazetového předzesilovače ke vstupům čipu. Odpájel jsem oba původní vazební kondenzátory v cestě od kazetového předzesilovače, jeden pro každý kanál. Na odpojeném rádiu si proměřte, která ploška po odstraněném kondenzátoru vede k pinu 13 nebo 9. Do těchto plošek na straně čipu jsem napájel malé kolíky, abych mohl AUX destičku kdykoliv odpojit. Nenechávejte oba zdroje spojené a nepřipojujte jack k magnetické hlavě.
 2. Špička jacku (Tip) je levý kanál, prostřední kroužek (Ring) pravý a zbytek (Sleeve) společná zem. U zásuvky si kontakty proměřte se zasunutým konektorem. Obě značky Sleeve ve schématu jsou stejná zem. V rádiu použijte ověřenou signálovou zem. Mínus reproduktoru sem nepatří.
 3. Z jacku jsem vedl každý kanál přes 47 kΩ. Za tímto odporem se cesta větví. Přes 10 kΩ vede na zem a přes kondenzátor 10 µF do rádia. **Plus kondenzátoru patří směrem k rádiu.** Na obou vstupech jsem naměřil asi 4,3 V stejnosměrných při FM i TAPE. Kondenzátor tohle napětí oddělí od přehrávače.
 4. Na samotné destičce bez rádia a přehrávače by mezi každým vstupem a zemí mělo být přibližně 57 kΩ. Zkontrolujte i případné zkraty. Před vrtáním sundejte plech, ať piliny neskončí na desce. Ověřte si místo na zasunutý jack za palubkou. Destičku zaizolujte a upevněte.
 
 <img src="photos/jack.webp" alt="Hotová zdířka AUX 3,5 mm vzadu na rádiu" width="460">
+
+Takhle vypadají oba napájené kolíky. Signál z naší AUX destičky k nim vede přes její vlastní vazební kondenzátory. Ověřenou signálovou zem jsem připojil zvlášť vodičem.
+
+<img src="photos/tda7313d-headers.jpg" alt="Dva napájené kolíky v ploškách původních kondenzátorů pro rozpojitelné vodiče AUX" width="500">
 
 ## Destička proti přebuzení
 

@@ -16,18 +16,26 @@ Mine is the Mexican-market Suburban radio marked **GM/ELECLA 93425101**. Similar
 
 On mine the tape pair is **pin 13 (L3, left)** and **pin 9 (R3, right)**. [TDA7313 pinout, page 1, top view](https://www.ame.cz/TDA7313-a261375.pdf#page=1). Check the pin 1 mark and trace your tape circuit before cutting anything. The chip has three stereo inputs and the radio maker picks which one is tape.
 
+Here are the exact solder pads on my board, marked **13 = left (L)** and **9 = right (R)**. They are connected to the chip inputs, so there is no need to solder directly onto its tiny legs.
+
+<img src="photos/tda7313d-pins.jpg" alt="TDA7313D input solder pads marked 13 (left) and 9 (right)" width="500">
+
 ## What I soldered
 
 I used two 47 kΩ resistors, two 10 kΩ resistors, two 10 µF / 50 V electrolytics, a stereo 3.5 mm panel jack, shielded cable and a scrap of perfboard about 30 mm square.
 
 ![Two identical attenuators with the positive capacitor leads towards the radio](wiring.svg)
 
-1. Disconnect power before opening or soldering. Find the two traces from the tape preamp to the input pair. Isolate the preamp outputs from those inputs. I used the radio side of the disconnected audio path. Don't mix the two sources together or feed the tape head.
+1. Disconnect power before opening or soldering. Find the two traces from the tape preamp to the input pair. I desoldered the two original tape-path coupling capacitors, one for each channel, to disconnect the preamp outputs. Check continuity with the radio unpowered and use the pad on the chip side of each removed capacitor, leading to pin 13 or 9. I soldered small header pins into those pads so I could unplug the AUX board later. Don't mix the two sources together or feed the tape head.
 2. On the jack, tip is left, ring is right and sleeve is signal ground. Check the lugs with a plug and meter. Both sleeve labels in the drawing mean the same connection. Use the radio's verified audio ground. Never use a speaker minus terminal.
 3. For each channel, run the jack signal through 47 kΩ. From that junction run 10 kΩ to ground and a 10 µF capacitor to the matching radio input. **The capacitor's positive lead faces the radio.** I measured about 4.3 V DC on those inputs in both FM and TAPE. Keep that voltage out of the player.
 4. With the little board disconnected from the player and radio, expect about 57 kΩ from each jack channel to sleeve. Check for shorts. Before drilling, take the metal panel away from the electronics, clear out the chips and check the plug will fit behind the dash. Insulate and secure the board.
 
 <img src="photos/jack.webp" alt="Finished rear AUX jack with the 3.5 mm label" width="460">
+
+Here are the two header pins after soldering. The new AUX board feeds them through its own coupling capacitors. I used a separate wire for the verified signal ground.
+
+<img src="photos/tda7313d-headers.jpg" alt="Two header pins soldered into the original capacitor pads for detachable AUX leads" width="500">
 
 ## The little board that stopped the distortion
 
