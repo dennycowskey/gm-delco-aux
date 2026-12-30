@@ -46,6 +46,10 @@ Takhle vypadají oba napájené kolíky. Signál z naší AUX destičky k nim ve
 
 Při vyšší hlasitosti telefonu to chrčelo. Dělič ze 47 kΩ a 10 kΩ pustí dál asi 18 % původního napětí, když nepočítám zatížení vstupem rádia. Takhle jsem obě větve poskládal na destičku se samostatnými měděnými ploškami.
 
+A takhle vypadá moje hotová destička. Žádná věda: čtyři odpory, dva kondenzátory a dvě pinové lišty na kousku univerzálního plošňáku.
+
+<img src="photos/aux-perfboard.jpg" alt="Hotová napájená destička AUX se čtyřmi odpory, dvěma kondenzátory a pinovými lištami" width="510">
+
 ![Rozmístění součástek a pohled ze strany pájení](perfboard-cs.webp)
 
 [Anglický nákres](perfboard-en.svg) · Destičku otočte jako stránku v knížce. Řádek 10 zůstane nahoře.

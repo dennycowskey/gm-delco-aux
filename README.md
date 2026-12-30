@@ -41,6 +41,10 @@ Here are the two header pins after soldering. The new AUX board feeds them throu
 
 Turning up my phone used to make the music sound like a blown speaker. The two resistors on each side bring the signal down to about 18% before the radio loads it. The capacitors keep the radio’s DC bias off the jack.
 
+Here’s the little board I actually soldered. Nothing fancy: four resistors, two capacitors and two pin headers on a scrap of perfboard.
+
+<img src="photos/aux-perfboard.jpg" alt="The finished DIY AUX attenuator board with four resistors, two electrolytic capacitors and pin headers" width="510">
+
 ![Perfboard layout, top and mirrored underside](perfboard-en.svg)
 
 I used perfboard with a separate copper pad at each hole. Flip it like a page, keeping row 10 at the top. The cap leads are close together, so here’s my cheat sheet.
